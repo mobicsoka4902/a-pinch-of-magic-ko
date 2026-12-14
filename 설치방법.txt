@@ -1,0 +1,15 @@
+A Pinch of Magic 한글패치
+
+[설치]
+1. 이 압축 안의 "A Pinch of Magic" 폴더를 스팀 게임 폴더의 상위 폴더에 그대로 덮어쓰기 합니다.
+   스팀 게임 폴더: ...\Steam\steamapps\common\A Pinch of Magic
+   (스팀 라이브러리 → 게임 우클릭 → 관리 → 로컬 파일 보기로도 열 수 있음)
+   원래 게임 파일은 덮어쓰지 않고 새 파일만 추가됩니다.
+2. 게임을 켜면 바로 한국어로 시작합니다.
+
+[들어 있는 것]
+- game\korean_patch.rpy : 시작할 때 한국어로 맞추는 설정
+- game\tl\korean\ : 번역 대사, 화면 문구, 한글 글꼴(고운돋움·고운바탕, OFL)
+
+[되돌리기]
+game\korean_patch.rpy 와 game\tl\korean 폴더를 지우면 원래대로 돌아갑니다.
