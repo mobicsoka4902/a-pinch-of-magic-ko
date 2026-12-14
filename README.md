@@ -34,7 +34,7 @@ Crystal Game Works가 NaNoRenO 게임 잼을 위해 한 달 동안 만든 짧은
 
 ## 설치
 
-1. [`release/APinchOfMagic_한글패치.zip`](release/APinchOfMagic_한글패치.zip)를 받습니다.
+1. [`release/APinchOfMagic_ko.zip`](release/APinchOfMagic_ko.zip)를 받습니다.
 2. 압축 안의 `A Pinch of Magic` 폴더를 Steam 게임 폴더의 **상위 폴더**(`steamapps\common`)에 그대로 덮어씁니다.
    - 게임 폴더: Steam 라이브러리에서 게임 우클릭 → 관리 → 로컬 파일 보기
    - 보통 `C:\Program Files (x86)\Steam\steamapps\common\A Pinch of Magic`
